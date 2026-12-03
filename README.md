@@ -107,14 +107,3 @@ Future improvements can focus on handling class imbalance and developing models 
 The complete Python notebook is available in this repository:
 
 `PM_PROJ.ipynb`
-
-## Project Screenshots
-
-### Failure Type Analysis
-![Failure Type Analysis](images/failure_type_analysis.png)
-
-### Machine Failure Analysis
-![Machine Failure Analysis](images/machine_failure_analysis.png)
-
-### Correlation Analysis
-![Correlation Analysis](images/correlation_analysis.png)
